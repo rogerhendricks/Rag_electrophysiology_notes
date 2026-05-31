@@ -3,6 +3,10 @@
 | ----- | --------| -------- | -------- |
 | VVI | | Symptomatic bradycardia in the patient with associated </br>terminal illness or other medical conditions from which </br>recovery is not anticipated and pacing is life sustaining only | Patients with known PM syndrome or hemodynamic deterioration with ventricular pacing at the time of implantation </br>CI patient who will benefit from rate response </br>Patients with hemodynamic need for dual‐chamber pacing|
 | VVIR | Fixed atrial arrhythmias (AF or atrial flutter) with symptomatic bradycardia | Same as for VVI | Patients with known PM syndrome or hemodynamic deterioration with ventricular pacing at the time of implantation </br>Patients with hemodynamic need for dual‐chamber pacing |
-| AAI |
-
-Page 127 Cardiac Pacing
+| AAI | Symptomatic bradycardia as a result of SND in the otherwise CC patient when AV conduction can be proven normal | | Patients with hemodynamic need for dual‐chamber pacing </br>SND with associated AV block demonstrated either spontaneously or during preimplantation testing. In the unlikely event that atrial sensing is inadequate |
+| AAIR | Symptomatic bradycardia as a result of SND in the CI patient when AV conduction can be proven normal | | Same as for AAI |
+| VDD | Congenital AV block </br>AV block when sinus node function can be proven normal | AV block when sinus node function can be proven normal | SND</br>AV block accompanied by SND</br>When adequate atrial sensing cannot be attained AV block accompanied by paroxysmal supraventricular tachycardias |
+| VDDR | Same as for VDD, but when a potential need for ventricular rateadaptive pacing also exists | | Same as for VDD |
+| DDD* | AV block and SND in the CC patient <br>Need for AV synchrony; e.g., to maximize cardiac output, inactive patients</br> Previous PM syndrome with VVI(R) PM| For any rhythm disturbance when atrial sensing and capture are possible, with the exception of AF or atrial flutter, potentially to minimize future AF, reduce morbidity, and improve survival | Chronic AF, atrial flutter, giant inexcitable atrium, or other frequent paroxysmal supraventricular tachyarrhythmias</br> When adequate atrial sensing cannot be attained |
+| DDDR | AV block and SND in the CI patient | Same as for DDD | Same as for DDD |
+* DDI and DDIR are not included as separate modes in this table because they are not commonly used as the preimplantation modes of choice.
